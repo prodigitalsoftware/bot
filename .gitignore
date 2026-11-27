@@ -1,0 +1,9 @@
+# Check the status of your files
+git status
+
+# If app.py is not committed, add and commit it:
+git add app.py requirements.txt .gitignore
+git commit -m "Ensure app.py is in the root directory"
+
+# Push to GitHub
+git push origin main
